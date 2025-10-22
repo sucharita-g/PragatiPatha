@@ -1,1 +1,1 @@
-"#Pragathipatha - Interactive Study Group Web App" 
+# "Pragathipatha - Interactive Study Group Web App" 
